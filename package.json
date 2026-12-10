@@ -1,22 +1,27 @@
 {
-  "name": "@onekiloparsec/js9-plugin-simbad",
+  "name": "@4pi-tech/js9-plugin-simbad",
   "version": "0.1.0",
   "private": false,
-  "license": "UNLICENSED",
+  "license": "MIT",
   "description": "JS9 plugin: CDS Simbad named-object overlay for FITS/XISF images",
   "main": "dist/plugin.js",
   "types": "dist/plugin.d.ts",
   "files": [
     "dist",
-    "README.md"
+    "README.md",
+    "LICENSE"
   ],
   "publishConfig": {
-    "access": "restricted",
-    "registry": "https://npm.pkg.github.com"
+    "access": "public",
+    "registry": "https://registry.npmjs.org"
   },
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/onekiloparsec/js9-plugin-simbad.git"
+    "url": "git+https://github.com/4pi-tech/js9-plugin-simbad.git"
+  },
+  "homepage": "https://github.com/4pi-tech/js9-plugin-simbad#readme",
+  "bugs": {
+    "url": "https://github.com/4pi-tech/js9-plugin-simbad/issues"
   },
   "scripts": {
     "build": "rollup -c",

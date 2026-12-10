@@ -1,7 +1,7 @@
 /**
  * Minimal ambient declaration of the JS9 runtime globals this plugin uses.
  * Hand-maintained on purpose: the plugin must not take a hard dependency on
- * the @onekiloparsec/js9 package — it consumes JS9 only at runtime via the
+ * the @4pi-tech/js9 package — it consumes JS9 only at runtime via the
  * window-attached global.
  *
  * Keep this file narrow. Anything beyond what `plugin.ts` calls should not

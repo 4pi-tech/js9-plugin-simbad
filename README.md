@@ -1,6 +1,6 @@
-# @onekiloparsec/js9-plugin-simbad
+# @4pi-tech/js9-plugin-simbad
 
-Private JS9 plugin: **CDS Simbad named-object overlay** for FITS/XISF images.
+JS9 plugin: **CDS Simbad named-object overlay** for FITS/XISF images.
 
 On every image display, the plugin computes the WCS field of view, queries
 [Simbad TAP](https://simbad.cds.unistra.fr/simbad/sim-tap/) for known objects
@@ -15,19 +15,15 @@ pan/zoom is intentionally deferred.
 
 ## Install (consumer side)
 
-This package is published as a restricted package on GitHub Packages. The
-host project must:
+Published on npmjs.com. The host project must:
 
-1. Be authenticated to `npm.pkg.github.com` for the `@onekiloparsec` scope
-   (see GitHub's docs on PAT-based npm auth, or rely on the GitHub Actions
-   `GITHUB_TOKEN` in CI with `packages: read`).
-2. Install:
+1. Install:
 
    ```sh
-   npm install @onekiloparsec/js9-plugin-simbad
+   npm install @4pi-tech/js9-plugin-simbad
    ```
 
-3. Inject the plugin script and host div into the JS9 page. With JS9's
+2. Inject the plugin script and host div into the JS9 page. With JS9's
    `loadJS9Runtime`, append the plugin to `pluginScripts` and add the host
    div alongside the other plugin divs:
 
@@ -66,4 +62,4 @@ planned for v0.2).
 
 ## License
 
-UNLICENSED. Internal use only — do not redistribute.
+MIT, Copyright (c) 2026 4Pi Technologies. See [LICENSE](LICENSE).
